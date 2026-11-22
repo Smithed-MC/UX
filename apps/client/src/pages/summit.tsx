@@ -154,19 +154,8 @@ export default function SummitPage() {
 							gap: "0.25rem",
 						}}
 					>
-						<span style={{ fontSize: "1.1rem", fontWeight: 700 }}>
-							SERVER IP
-						</span>
-						<span
-							style={{
-								fontFamily: "monospace",
-								fontWeight: 800,
-								fontSize: "2.5rem",
-								color: "#A0C4F9",
-								marginTop: "0.25rem",
-							}}
-						>
-							summit.smithed.net
+						<span style={{ fontSize: "1.25rem", fontWeight: 700 }}>
+							Summit has concluded
 						</span>
 					</div>
 					<div
@@ -219,7 +208,7 @@ export default function SummitPage() {
 					id="rsvp"
 					style={{ alignSelf: "center" }}
 				>
-					<div style={{ textAlign: "center", gap: "0.5rem" }} className="container">
+					{/* <div style={{ textAlign: "center", gap: "0.5rem" }} className="container">
 						<span style={{ fontSize: "1.75rem", fontWeight: 700 }}>
 							RSVP & JOIN THE COMMUNITY
 						</span>
@@ -228,7 +217,7 @@ export default function SummitPage() {
 						</span>
 					</div>
 
-					<RSVP />
+					<RSVP /> */}
 
 					<div className="container" style={{ gap: "0.75rem", alignItems: "center", width: "100%", marginTop: "0.5rem" }}>
 						<span style={{ fontSize: "0.85rem", fontWeight: 600, color: "var(--subText)", letterSpacing: "0.05em" }}>
