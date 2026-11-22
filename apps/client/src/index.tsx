@@ -141,7 +141,7 @@ export function ClientApplet() {
 				<meta name="og:image" content="/icon.png" />
 			</Helmet>
 
-			<div
+			{/* <div
 				id="nightlyWarningBar"
 				style={{
 					width: "100%",
@@ -184,7 +184,7 @@ export function ClientApplet() {
 						setHideSummit(true)
 					}}
 				/>
-			</div>
+			</div> */}
 
 			{import.meta.env.VITE_NIGHTLY && !hideWarning && (
 				<div
