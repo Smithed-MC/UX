@@ -8,7 +8,7 @@ RUN add-apt-repository ppa:deadsnakes/ppa
 RUN apt update
 RUN apt install -y python3-full python3-pip git curl
 
-RUN pip install --break-system-packages git+https://github.com/Smithed-MC/smithed-python@3f29b023a070ef72ffb3bdbbd7c21d36e8c67d5a rich 
+RUN pip install --break-system-packages --ignore-installed typing-extensions git+https://github.com/Smithed-MC/smithed-python@3f29b023a070ef72ffb3bdbbd7c21d36e8c67d5a rich 
 
 RUN mkdir /usr/local/nvm
 ENV NVM_DIR /usr/local/nvm
