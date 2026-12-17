@@ -13,6 +13,11 @@ Format.Set("semver", (v) => coerce(v) != null)
 console.log(Format.Has("semver"))
 
 export const supportedMinecraftVersions = [
+	"26.4.1",
+	"26.4.1-rc-4",
+	"26.4.1-rc-3",
+	"26.4.1-rc-2",
+	"26.4.1-rc-1",
 	"26.4",
 	"26.4-rc-2",
 	"26.4-rc-1",
@@ -224,7 +229,7 @@ export const fullMinecraftVersions = supportedMinecraftVersions.filter(
 	(v) => !v.includes("-")
 )
 
-export const latestMinecraftVersion = "26.4"
+export const latestMinecraftVersion = "26.4.1"
 
 export const MinecraftVersionSchema = Type.Union(
 	supportedMinecraftVersions.map((v) => Type.Literal(v))
