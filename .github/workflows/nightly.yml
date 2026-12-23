@@ -16,7 +16,7 @@ jobs:
         strategy:
             fail-fast: false
             matrix:
-                os: [macos-latest, ubuntu-latest, windows-latest]
+                os: [macos-latest, ubuntu-22.04, windows-latest]
 
         steps:
             - uses: actions/checkout@v3
@@ -39,7 +39,7 @@ jobs:
               env:
                   ACTIONS_ALLOW_UNSECURE_COMMANDS: true
 
-            - if: ${{ matrix.os == 'ubuntu-latest'}}
+            - if: ${{ matrix.os == 'ubuntu-22.04'}}
               name: Install Ubuntu Dependencies
               run: |
                   npm i turbo-linux-64 @tauri-apps/cli-linux-x64-gnu && 
@@ -67,7 +67,7 @@ jobs:
               run: npx turbo run build --filter=desktop
 
             - name: Upload a Build Artifact
-              uses: actions/upload-artifact@v3.1.1
+              uses: actions/upload-artifact@v6
               with:
                   # Artifact name
                   name: ${{ matrix.os }}
