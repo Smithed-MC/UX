@@ -105,6 +105,7 @@ export function Pack({
 			</div>
 			<div
 				style={{
+					alignSelf: "stretch",
 					height: "2.5rem",
 					maxHeight: "2.5rem",
 					lineHeight: "1.25rem",
